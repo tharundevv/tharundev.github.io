@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tharun N | AI Engineer & Full Stack Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+<div class="overlay"></div>
+<div class="cursor-glow"></div>
+
+<header>
+<nav class="navbar">
+    <h2 class="logo">
+    <i>Hello,</i> <span>welcome to my story</span>
+</h2>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="menu" onclick="toggleMenu()">☰</div>
+</nav>
+</header>
+
+<!-- HERO -->
+<section id="greeting" class="fade-in">
+<div class="greeting-container">
+
+<div class="greeting-content">
+    <h1>Hello, I'm</h1>
+    <h2><span class="highlight">Tharun N</span></h2>
+    <h3 class="role"><span id="typing"></span></h3>
+
+    <p class="hero-desc">
+        AI Engineer turned Full Stack Java Developer — building intelligent systems 
+        with RAG, LangChain, and scalable backend architecture.
+    </p>
+
+    <div class="hero-contact">
+        <p>📧 nimmakayalatharun1203@gmail.com</p>
+    </div>
+
+  <div class="social-links">
+    <a href="https://www.linkedin.com/in/tharun0/" target="_blank" class="linkedin-link">
+        <img src="images/Linkedin-logo.jpeg" alt="LinkedIn" class="social-logo">
+        <div>
+            <span>Let’s Connect</span><br>
+            <small>linkedin.com/in/tharun0</small>
+        </div>
+    </a>
+</div>
+
+    <div class="buttons">
+        <a href="https://drive.google.com/file/d/13tmsMoKnaID6d7TBQ6773e5uKoUvWVYf/view?usp=sharing" class="btn primary">Download CV</a>
+        <a href="#projects" class="btn secondary">View Projects</a>
+    </div>
+</div>
+
+<div class="greeting-image">
+    <div class="image-box">
+        <img src="images/tharun.png" alt="Tharun">
+    </div>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section fade-in">
+<h2>About Me</h2>
+<div class="card glass intro-card">
+  <p class="intro-line">🚀 Full Stack Java Developer</p>
+  
+  <h3 class="highlight">
+    Building scalable systems with a touch of AI
+  </h3>
+
+  <p class="description">
+    I design backend systems that are not just reliable, but intelligent —
+    integrating <span>RAG</span>, <span>LLMs</span>, and <span>semantic search</span>.
+  </p>
+
+  <p class="closing">
+    Turning solid engineering into smart, real-world products.
+  </p>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section fade-in">
+<h2>Technical Skills</h2>
+
+<div class="skills-container">
+<div class="card glass hover-card"><h4 class="card-title">Programming</h4><p>Java, Python</p></div>
+<div class="card glass hover-card"><h4 class="card-title">Frontend</h4><p>HTML, CSS, JavaScript</p></div>
+<div class="card glass hover-card"><h4 class="card-title">Backend</h4><p>Spring Boot, REST APIs, MVC</p></div>
+<div class="card glass hover-card"><h4 class="card-title">Database</h4><p>MySQL</p></div>
+<div class="card glass hover-card"><h4 class="card-title">Tools</h4><p>JPA, Hibernate, Git, Postman</p></div>
+<div class="card glass hover-card"><h4 class="card-title">Cloud</h4><p>Azure AI, Blob Storage, AI Search</p></div>
+<div class="card glass hover-card"><h4 class="card-title">AI / LLM</h4><p>RAG, LangChain, GPT Models</p></div>
+</div>
+
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section fade-in">
+<h2>Experience</h2>
+
+<div class="card glass hover-card">
+<h3 class="card-title">Full Stack Training</h3>
+<p class="meta">June 2025 – October 2025</p>
+<ul>
+<li>Learned full stack development using Java, Spring Boot, and frontend technologies</li>
+<li>Built end-to-end applications with REST APIs and database integration</li>
+</ul>
+</div>
+
+<div class="card glass hover-card">
+<h3 class="card-title">Java Full Stack Intern</h3>
+<p class="meta">November 2025 – April 2026</p>
+<ul>
+<li>Developed scalable REST APIs using Spring Boot</li>
+<li>Worked on full stack applications with MySQL</li>
+<li>Improved backend performance and deployment readiness</li>
+</ul>
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section fade-in">
+  <h2>Projects</h2>
+
+  <div class="grid">
+
+    <!-- Project 1 -->
+    <div class="card glass hover-card">
+      <img src="images/project2.jpg" alt="AI RAG Project" class="card-img">
+      <h3 class="card-title">AI Enterprise Knowledge Assistant</h3>
+      <ul>
+        <li>Built chatbot using RAG + LangChain</li>
+        <li>Enabled natural language search on enterprise data</li>
+        <li>Integrated GPT models</li>
+      </ul>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="card glass hover-card">
+      <img src="images/travel.png" alt="Travel Booking System" class="card-img">
+      <h3 class="card-title">Full Stack Travel Booking Platform</h3>
+      <ul>
+        <li>Developed dynamic booking system</li>
+        <li>Built REST APIs using Spring Boot</li>
+        <li>Integrated MySQL database</li>
+      </ul>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="card glass hover-card">
+      <img src="images/project.jpeg" alt="ML Health Prediction" class="card-img">
+      <h3 class="card-title">ML Health Prediction System</h3>
+      <ul>
+        <li>Created ML model using Python</li>
+        <li>Performed feature engineering</li>
+        <li>Improved prediction accuracy</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section fade-in">
+<h2>Education</h2>
+
+<div class="card glass">
+<h3>B.E Computer Science</h3>
+<p>Chennai Institute of Technology</p>
+<p>CGPA: 8.08</p>
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section fade-in">
+<h2>Contact</h2>
+
+<div class="card glass center">
+<p>Email: nimmakayalatharun1203@gmail.com</p>
+<p>Location: Hyderabad</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Tharun N</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
